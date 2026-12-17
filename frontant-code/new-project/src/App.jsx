@@ -1,27 +1,16 @@
 import React from 'react';
 
-
-
-
-const Logingbutton = (isLoggedIn) => {
-   if (isLoggedIn==true) {
-    return <button>Logout</button>
-   } else {
-    return <button>Login</button>
-   }
-}
 const App = () => {
 
-
-
+  const marks=false;
 
   return (
     <div>
-      <ul>
-       <h1>Welcome</h1>
-      <Logingbutton isLoggedIn={false } />
-        
-      </ul>
+      
+      <h1>Welcome to React</h1>
+      {marks==true?<p>hello</p> : <p>bye</p>}
+
+
     </div>
   );
 };
